@@ -1,0 +1,7 @@
+{
+  "version": "2.8.3",
+  "title": "MovieBox Pro v2.8.3 \ud83d\ude80",
+  "changelog": "\u2022 Official domain officialmoviebox.com updated with failover cluster\n\u2022 1080p Ultra-HD High Speed Direct Stream integration\n\u2022 Native Android 1-Click In-App Auto Updater\n\u2022 Windows 1-Click Direct Download updater",
+  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.3/MovieBox.apk",
+  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.3/MovieBox.exe"
+}
