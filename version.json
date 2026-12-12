@@ -1,7 +1,7 @@
 {
-  "version": "2.8.3",
-  "title": "MovieBox Pro v2.8.3 \ud83d\ude80",
-  "changelog": "\u2022 Official domain officialmoviebox.com updated with failover cluster\n\u2022 1080p Ultra-HD High Speed Direct Stream integration\n\u2022 Native Android 1-Click In-App Auto Updater\n\u2022 Windows 1-Click Direct Download updater",
-  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.3/MovieBox.apk",
-  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.3/MovieBox.exe"
+  "version": "2.8.4",
+  "title": "MovieBox Pro v2.8.4 🚀",
+  "changelog": "• Dual-site playback & download engine (movieboxonline.net + officialmoviebox.com)\n• Adaptive multi-quality DASH (1080p/720p/480p) + X-MB-Token proxy\n• Auto-resume from watch history (search & watch links)\n• Player Volume Boost (100%-300%) & Action Limiter / Night Mode\n• Deep pre-buffering (150s DASH / 256KB MP4 chunks)",
+  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.4/MovieBox.apk",
+  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.4/MovieBox.exe"
 }
