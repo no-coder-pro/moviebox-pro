@@ -15,8 +15,8 @@ Welcome to the official repository for **MovieBox Pro** binaries and cross-platf
 
 ### Features:
 - 📺 Live TV & Sports hub with 50+ providers & 3-source auto-fallback
+- 🔊 Volume Booster & Stabilizer
 - 🔔 What's New notification drawer & ✨ AI Movie/Series Picks
 - 🖼️ Picture-in-Picture (PiP) player mode & optimized Mobile/PC layout
-- ⚡ 1080p Ultra-HD DASH streaming, deep pre-buffering & high-speed downloads
+- ⚡ Dual-site playback, 1080p DASH & deep pre-buffering
 - 📱 Native Standalone Android App with In-App Update support
-- 🛡️ Advanced Adult Filter & Clean UI
