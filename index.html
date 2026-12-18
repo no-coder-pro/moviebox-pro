@@ -140,9 +140,21 @@
 
         .dl-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 16px;
             margin-top: 24px;
+        }
+
+        @media (max-width: 920px) {
+            .dl-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 520px) {
+            .dl-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         .dl-card {
@@ -456,7 +468,7 @@
                 </a>
 
                 <a class="dl-card" id="dlBat"
-                    href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.bat"
+                    href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Windows.bat"
                     target="_blank">
                     <div class="dl-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -471,7 +483,7 @@
                 </a>
 
                 <a class="dl-card" id="dlSh"
-                    href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.sh" target="_blank">
+                    href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Linux.sh" target="_blank">
                     <div class="dl-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -610,11 +622,11 @@
             document.getElementById('shotLightbox').style.display = 'flex';
         }
         const APP_LINKS = {
-            version: 'v2.8.5',
+            version: 'v3.0.0',
             apk: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk',
             exe: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe',
-            bat: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.bat',
-            sh: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.sh'
+            bat: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Windows.bat',
+            sh: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Linux.sh'
         };
         const applyReleaseInfo = (info) => {
             const ver = info.version ? (String(info.version).startsWith('v') ? info.version : 'v' + info.version) : APP_LINKS.version;
