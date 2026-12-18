@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBINL MovieBox Pro — Download App (APK, EXE, SH, BAT)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0b0d14;
+            --glass: rgba(20, 25, 40, 0.58);
+            --glass-border: rgba(255, 255, 255, 0.13);
+            --primary: #e50914;
+            --primary-grad: linear-gradient(135deg, #e50914 0%, #b81d24 100%);
+            --text: #f8fafc;
+            --muted: #94a3b8;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Outfit', system-ui, sans-serif; }
+        body {
+            background-color: var(--bg);
+            background-image:
+                radial-gradient(ellipse 70% 45% at 15% 0%, rgba(229, 9, 20, 0.16), transparent 65%),
+                radial-gradient(ellipse 65% 40% at 85% 10%, rgba(56, 189, 248, 0.13), transparent 65%);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.5;
+        }
+        .nav {
+            position: sticky; top: 0; z-index: 50;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 14px 6%;
+            background: rgba(12, 16, 28, 0.62);
+            backdrop-filter: blur(22px) saturate(160%);
+            -webkit-backdrop-filter: blur(22px) saturate(160%);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .logo { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+        .logo span { color: var(--primary); }
+        .ver-pill {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+            background: rgba(255, 255, 255, 0.07); border: 1px solid var(--glass-border);
+        }
+        .container { max-width: 1160px; margin: 0 auto; padding: 48px 5% 80px; }
+        .hero {
+            text-align: center; padding: 44px 24px; border-radius: 24px;
+            background: linear-gradient(145deg, rgba(24, 30, 48, 0.68), rgba(14, 17, 28, 0.56));
+            backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            margin-bottom: 40px;
+        }
+        .hero h1 { font-size: clamp(28px, 5vw, 48px); font-weight: 800; margin-bottom: 12px; }
+        .hero p { color: var(--muted); max-width: 660px; margin: 0 auto 28px; font-size: 16px; }
+        .dl-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px; margin-top: 24px;
+        }
+        .dl-card {
+            display: flex; flex-direction: column; align-items: center; text-align: center;
+            padding: 22px 18px; border-radius: 18px; text-decoration: none; color: var(--text);
+            background: linear-gradient(155deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.025));
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s, box-shadow 0.22s;
+        }
+        .dl-card:hover {
+            transform: translateY(-5px); border-color: rgba(229, 9, 20, 0.65);
+            box-shadow: 0 16px 36px rgba(229, 9, 20, 0.2);
+        }
+        .dl-icon {
+            width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center;
+            margin-bottom: 12px; background: rgba(229, 9, 20, 0.14); border: 1px solid rgba(229, 9, 20, 0.35);
+            color: #ff4d58;
+        }
+        .dl-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+        .dl-card span { font-size: 12.5px; color: var(--muted); margin-bottom: 14px; }
+        .dl-btn {
+            padding: 8px 18px; border-radius: 999px; font-size: 13px; font-weight: 700;
+            background: var(--primary-grad); color: #fff;
+        }
+        .sec-title { font-size: 24px; font-weight: 800; margin: 42px 0 18px; display: flex; align-items: center; gap: 10px; }
+        .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+        .feat-card {
+            padding: 20px; border-radius: 16px;
+            background: var(--glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        }
+        .feat-card h4 { font-size: 16px; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+        .feat-card p { font-size: 13.5px; color: var(--muted); }
+        .shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+        .shot-card {
+            border-radius: 16px; overflow: hidden;
+            background: var(--glass); border: 1px solid var(--glass-border);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+        }
+        .shot-img-wrap {
+            aspect-ratio: 16 / 9; background: rgba(255, 255, 255, 0.03);
+            display: grid; place-items: center; color: var(--muted); font-size: 13px; position: relative;
+        }
+        .shot-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .shot-cap { padding: 12px 14px; font-size: 13.5px; font-weight: 600; }
+        footer { text-align: center; padding: 28px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--glass-border); }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="logo">BBINL <span>MOVIES</span></div>
+        <div class="ver-pill" id="verPill">Latest Release</div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Stream Movies, Anime &amp; Live TV</h1>
+            <p>All-in-one Glass UI streaming app with multi-engine fallback, 50+ Live TV providers, in-browser MP4 downloads, Cast filmography, and AI Picks.</p>
+
+            <div class="dl-grid">
+                <a class="dl-card" id="dlApk" href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk" target="_blank">
+                    <div class="dl-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/><path d="M9 10l3 3 3-3"/><path d="M12 7v6"/></svg>
+                    </div>
+                    <h3>Android APK</h3>
+                    <span>Standalone Android App</span>
+                    <div class="dl-btn">Download .APK</div>
+                </a>
+
+                <a class="dl-card" id="dlExe" href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe" target="_blank">
+                    <div class="dl-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                    </div>
+                    <h3>Windows App</h3>
+                    <span>Portable Desktop Executable</span>
+                    <div class="dl-btn">Download .EXE</div>
+                </a>
+
+                <a class="dl-card" id="dlBat" href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.bat" target="_blank">
+                    <div class="dl-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                    </div>
+                    <h3>Windows Launcher</h3>
+                    <span>One-Click Python Script</span>
+                    <div class="dl-btn">Download .BAT</div>
+                </a>
+
+                <a class="dl-card" id="dlSh" href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.sh" target="_blank">
+                    <div class="dl-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6"/><path d="M12 19h8"/></svg>
+                    </div>
+                    <h3>Linux / Termux</h3>
+                    <span>Shell Launcher Script</span>
+                    <div class="dl-btn">Download .SH</div>
+                </a>
+            </div>
+        </section>
+
+        <h2 class="sec-title">Key Features</h2>
+        <div class="feat-grid">
+            <div class="feat-card">
+                <h4>Multi-Engine Streaming</h4>
+                <p>MovieBox + MovieLinkBD (MLBD) + ChobiPlay + Anikoto Anime fallback with Sub/Dub, multi-server switching, and 1080p/4K playback.</p>
+            </div>
+            <div class="feat-card">
+                <h4>Live TV &amp; Sports Hub</h4>
+                <p>50+ Live TV playlists, Favorites pinning, Auto-Reconnect on drops, and 3-source auto-fallback for live sports events.</p>
+            </div>
+            <div class="feat-card">
+                <h4>In-Browser MP4 Downloads</h4>
+                <p>Direct MP4 downloads plus built-in FFmpeg.wasm engine to convert HLS (.m3u8) and DASH (.mpd) streams to MP4 right in the browser.</p>
+            </div>
+            <div class="feat-card">
+                <h4>Cast &amp; More Like This</h4>
+                <p>Click any actor in the player sidebar to explore their full filmography, plus region-aware infinite-scroll recommendations.</p>
+            </div>
+            <div class="feat-card">
+                <h4>Smart Player Controls</h4>
+                <p>Anikoto Skip Intro/Outro button, 3-second MLBD intro auto-mute, Volume Booster, Night Mode, PiP, and subtitle sync.</p>
+            </div>
+            <div class="feat-card">
+                <h4>AI Picks &amp; What's New</h4>
+                <p>Mood-based AI recommendations, animated What's New drawer, dynamic TMDB hero backdrops, and LAN Multi-Device Sharing.</p>
+            </div>
+        </div>
+
+        <h2 class="sec-title">Screenshots</h2>
+        <div class="shot-grid">
+            <div class="shot-card">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/home.png" alt="Home Screen" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+                    <span style="display:none;">Add screenshots/home.png</span>
+                </div>
+                <div class="shot-cap">Glass UI Home &amp; Dynamic Backdrops</div>
+            </div>
+            <div class="shot-card">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/player.png" alt="Player Screen" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+                    <span style="display:none;">Add screenshots/player.png</span>
+                </div>
+                <div class="shot-cap">Player, Cast &amp; More Like This</div>
+            </div>
+            <div class="shot-card">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/livetv.png" alt="Live TV Hub" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+                    <span style="display:none;">Add screenshots/livetv.png</span>
+                </div>
+                <div class="shot-cap">Live TV &amp; Sports Multi-Provider</div>
+            </div>
+            <div class="shot-card">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/cast.png" alt="Cast Page" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+                    <span style="display:none;">Add screenshots/cast.png</span>
+                </div>
+                <div class="shot-cap">Actor Profile &amp; Filmography</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>BBINL MovieBox Pro &bull; Open-Source Streaming &amp; Media Hub</footer>
+
+    <script>
+        // Update these URLs when you publish your GitHub release
+        const APP_LINKS = {
+            version: 'v2.9.0',
+            apk: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk',
+            exe: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe',
+            bat: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.bat',
+            sh: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/run.sh'
+        };
+        document.getElementById('verPill').textContent = APP_LINKS.version;
+        document.getElementById('dlApk').href = APP_LINKS.apk;
+        document.getElementById('dlExe').href = APP_LINKS.exe;
+        document.getElementById('dlBat').href = APP_LINKS.bat;
+        document.getElementById('dlSh').href = APP_LINKS.sh;
+    </script>
+</body>
+</html>
