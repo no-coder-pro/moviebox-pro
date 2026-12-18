@@ -185,40 +185,69 @@
 
         <h2 class="sec-title">Screenshots</h2>
         <div class="shot-grid">
-            <div class="shot-card">
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/home.png" alt="Home Screen" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-                    <span style="display:none;">Add screenshots/home.png</span>
+                    <img src="screenshots/home.png" alt="Glass UI Home & Dynamic Backdrops">
                 </div>
                 <div class="shot-cap">Glass UI Home &amp; Dynamic Backdrops</div>
             </div>
-            <div class="shot-card">
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/player.png" alt="Player Screen" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-                    <span style="display:none;">Add screenshots/player.png</span>
+                    <img src="screenshots/player.png" alt="Player, Cast & More Like This">
                 </div>
                 <div class="shot-cap">Player, Cast &amp; More Like This</div>
             </div>
-            <div class="shot-card">
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/livetv.png" alt="Live TV Hub" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-                    <span style="display:none;">Add screenshots/livetv.png</span>
+                    <img src="screenshots/tvplayerpage.png" alt="Live TV Player & Controls">
                 </div>
-                <div class="shot-cap">Live TV &amp; Sports Multi-Provider</div>
+                <div class="shot-cap">Live TV Player &amp; Quality/Subtitle Controls</div>
             </div>
-            <div class="shot-card">
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/cast.png" alt="Cast Page" onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-                    <span style="display:none;">Add screenshots/cast.png</span>
+                    <img src="screenshots/tvprovider.png" alt="Live TV Multi-Provider Hub">
                 </div>
-                <div class="shot-cap">Actor Profile &amp; Filmography</div>
+                <div class="shot-cap">Live TV 50+ Providers Hub</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/tvsportslive.png" alt="Live Sports Streaming">
+                </div>
+                <div class="shot-cap">Live Sports &amp; Match Streams</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/aipicker.png" alt="AI Movie & Series Picker">
+                </div>
+                <div class="shot-cap">AI Movie &amp; Series Picks</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/new%20upload%20notice%20and%20watchhistory.png" alt="What's New & Watch History">
+                </div>
+                <div class="shot-cap">What's New Drawer &amp; Watch History</div>
             </div>
         </div>
     </main>
 
+    <div id="shotLightbox" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(5,7,14,0.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);align-items:center;justify-content:center;padding:20px;cursor:zoom-out;">
+        <div style="max-width:1000px;width:100%;text-align:center;">
+            <img id="shotLightboxImg" src="" alt="" style="max-width:100%;max-height:82vh;border-radius:18px;border:1px solid rgba(255,255,255,0.2);box-shadow:0 24px 60px rgba(0,0,0,0.65);">
+            <div id="shotLightboxCap" style="margin-top:12px;color:#e2e8f0;font-weight:700;font-size:15px;"></div>
+        </div>
+    </div>
+
     <footer>BBINL MovieBox Pro &bull; Open-Source Streaming &amp; Media Hub</footer>
 
     <script>
+        function openShotModal(card) {
+            const img = card.querySelector('img');
+            const cap = card.querySelector('.shot-cap');
+            if (!img) return;
+            document.getElementById('shotLightboxImg').src = img.src;
+            document.getElementById('shotLightboxCap').textContent = cap ? cap.textContent : '';
+            document.getElementById('shotLightbox').style.display = 'flex';
+        }
         // Update these URLs when you publish your GitHub release
         const APP_LINKS = {
             version: 'v2.9.0',
