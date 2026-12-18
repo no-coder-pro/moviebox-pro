@@ -1,22 +1,18 @@
-# MovieBox Pro - Official Releases
+# BBINL MovieBox Pro v3.0.0 🚀
 
-Welcome to the official repository for **MovieBox Pro** binaries and cross-platform releases!
+All-in-one **Liquid Glass** streaming hub for **Android**, **Windows**, and **Linux / Termux**.
 
-## 🚀 Downloads (v2.8.5)
+## ✨ What's New in v3.0.0
+• Liquid Glass UI Redesign: Frosted glass navbar, cards, modals, search dropdown & Liquid Glass toasts
+• 16x Parallel Downloads (PC & Android): Reload-proof background HLS/DASH/MP4 downloads with native MP4 muxing & live progress
+• Multi-Engine Streaming: MovieBox + MovieLinkBD (MLBD) + ChobiPlay + Anikoto Anime fallback with Skip Intro/Outro & 3s MLBD auto-mute
+• Live TV & Sports Hub: 50+ providers, Favorites pinning, Auto-Reconnect & 3-source sports fallback
+• Cast Profiles & More Like This: Actor filmography pages, exact-title/year TMDB matching & infinite-scroll recommendations
+• Shake-to-Report Bug (APK): Shake phone to attach Logcat logs & send bug reports via encrypted Telegram bot
+• AI Picks, What's New Drawer & Dynamic TMDB Hero Backdrops
 
-| Platform | File | Description | Direct Download |
-| :--- | :--- | :--- | :--- |
-| **Android** | MovieBox.apk | Native Standalone Android APK (v2.8.5) | [Download APK](https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.5/MovieBox.apk) |
-| **Windows** | MovieBox.exe | Windows 64-bit Portable Executable | [Download EXE](https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.5/MovieBox.exe) |
-| **Windows Script** | MovieBox_Windows.bat | Windows Self-contained Python Runner | [Download BAT](https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.5/MovieBox_Windows.bat) |
-| **Linux / Mac** | MovieBox_Linux.sh | Linux/macOS Universal Shell Runner | [Download SH](https://github.com/no-coder-pro/moviebox-pro/releases/download/v2.8.5/MovieBox_Linux.sh) |
-
----
-
-### Features:
-- 📺 Live TV & Sports hub with 50+ providers & 3-source auto-fallback
-- 🔊 Volume Booster & Stabilizer
-- 🔔 What's New notification drawer & ✨ AI Movie/Series Picks
-- 🖼️ Picture-in-Picture (PiP) player mode & optimized Mobile/PC layout
-- ⚡ Dual-site playback, 1080p DASH & deep pre-buffering
-- 📱 Native Standalone Android App with In-App Update support
+## 📥 Downloads
+- **Android APK:** [MovieBox.apk](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.0/MovieBox.apk)
+- **Windows Desktop:** [MovieBox.exe](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.0/MovieBox.exe)
+- **Windows Launcher (.BAT):** [MovieBox_Windows.bat](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.0/MovieBox_Windows.bat)
+- **Linux / Termux (.SH):** [MovieBox_Linux.sh](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.0/MovieBox_Linux.sh)
