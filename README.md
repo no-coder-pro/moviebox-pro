@@ -11,7 +11,7 @@ All-in-one **Liquid Glass** streaming hub for **Android**, **Windows**, and **Li
 • Shake-to-Report Bug (APK): Shake phone to attach Logcat logs & send bug reports
 • AI Picks, What's New Drawer & Dynamic TMDB Hero Backdrops
 
-## 📥 Downloads (Always Latest)
+## 📥 Downloads
 - **Android APK:** [MovieBox.apk](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk)
 - **Windows Desktop:** [MovieBox.exe](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe)
 - **Windows Launcher (.BAT):** [MovieBox_Windows.bat](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Windows.bat)
