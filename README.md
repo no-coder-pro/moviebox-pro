@@ -8,7 +8,7 @@ All-in-one **Liquid Glass** streaming hub for **Android**, **Windows**, and **Li
 • Multi-Engine Streaming: MovieBox + MovieLinkBD (MLBD) + ChobiPlay + Anikoto Anime fallback with Skip Intro/Outro & 3s MLBD auto-mute
 • Live TV & Sports Hub: 50+ providers, Favorites pinning, Auto-Reconnect & 3-source sports fallback
 • Cast Profiles & More Like This: Actor filmography pages, exact-title/year TMDB matching & infinite-scroll recommendations
-• Shake-to-Report Bug (APK): Shake phone to attach Logcat logs & send bug reports via encrypted Telegram bot
+• Shake-to-Report Bug (APK): Shake phone to attach Logcat logs & send bug reports 
 • AI Picks, What's New Drawer & Dynamic TMDB Hero Backdrops
 
 ## 📥 Downloads
