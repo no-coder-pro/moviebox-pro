@@ -1,8 +1,8 @@
-# BBINL MovieBox Pro v3.0.0 🚀
+# BBINL MovieBox Pro v3.0.1 🚀
 
 All-in-one **Liquid Glass** streaming hub for **Android**, **Windows**, and **Linux / Termux**.
 
-## ✨ What's New in v3.0.0
+## ✨ What's New in v3.0.1
 • Liquid Glass UI Redesign: Frosted glass navbar, cards, modals, search dropdown & Liquid Glass toasts
 • 16x Parallel Downloads (PC & Android): Reload-proof background HLS/DASH/MP4 downloads with native MP4 muxing & live progress
 • Multi-Engine Streaming: MovieBox + MovieLinkBD (MLBD) + ChobiPlay + Anikoto Anime 
