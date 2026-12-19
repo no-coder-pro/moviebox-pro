@@ -434,6 +434,24 @@
             </div>
 
             <div class="dl-grid">
+                <a class="dl-card" id="dlBrowserApk"
+                    href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Browser.apk"
+                    target="_blank">
+                    <div class="dl-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="4" />
+                            <line x1="21.17" y1="8" x2="12" y2="8" />
+                            <line x1="3.95" y1="6.06" x2="8.54" y2="14" />
+                            <line x1="10.88" y1="21.94" x2="15.46" y2="14" />
+                        </svg>
+                    </div>
+                    <h3>Android Browser APK</h3>
+                    <span>Fastest • Opens in Chrome</span>
+                    <div class="dl-btn">Download Browser .APK</div>
+                </a>
+
                 <a class="dl-card" id="dlApk"
                     href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk"
                     target="_blank">
@@ -447,7 +465,7 @@
                         </svg>
                     </div>
                     <h3>Android APK</h3>
-                    <span>Standalone Android App</span>
+                    <span>Standalone WebView App</span>
                     <div class="dl-btn">Download .APK</div>
                 </a>
 
@@ -622,7 +640,8 @@
             document.getElementById('shotLightbox').style.display = 'flex';
         }
         const APP_LINKS = {
-            version: 'v3.0.0',
+            version: 'v3.0.1',
+            browserApk: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Browser.apk',
             apk: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk',
             exe: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe',
             bat: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Windows.bat',
@@ -633,6 +652,8 @@
             document.getElementById('verPill').textContent = ver;
             const fv = document.getElementById('footerVer');
             if (fv) fv.textContent = 'Release: ' + ver;
+            const bApkEl = document.getElementById('dlBrowserApk');
+            if (bApkEl) bApkEl.href = info.browser_apk_url || APP_LINKS.browserApk;
             document.getElementById('dlApk').href = info.apk_url || APP_LINKS.apk;
             document.getElementById('dlExe').href = info.exe_url || APP_LINKS.exe;
             document.getElementById('dlBat').href = info.bat_url || APP_LINKS.bat;
