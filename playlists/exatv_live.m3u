@@ -1,0 +1,229 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FKJGqmt3/image.png" group-title="Documentary",TLC
+https://mahaditv-secure.exaexamahadi.workers.dev/live/tlc_sd_abr/live/tlc_sd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJ4tm75Y/Hridoy-TV-HD-channel-(2).webp" group-title="Documentary",Animal Planet
+https://mahaditv-secure.exaexamahadi.workers.dev/live/animal_planet_sd_abr/live/animal_plnet_sd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Rhvk4q4S/image.png" group-title="Documentary",Wild Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/wild_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NCBbgKb/image.png" group-title="Documentary",Discovery  HD Investigation
+https://mahaditv-secure.exaexamahadi.workers.dev/live/id_hd_abr/live/id_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwy5xTF4/image.png" group-title="Documentary",Wild Earth
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/wild_earth.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jqh7yC9k/images.jpg" group-title="Documentary",History Tv18
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/history_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmXfl5LEm632YDgJh2KmO3_EAmMRkzTjuQublDb22BFQ4vgXlREAguqUum4PUk_Wr_D_FMfHld-c_PfVoQNUY8aVei4D71aRJjXtUBEd1NEz0hUwfbrIwO3Ju6j5toAZrdovsLrnSdfhI6VyNHyWmNh0ELZ63diKkczBr7bSZvc8mV2CA1H_Huvav3vw/s1080/1000015299.png" group-title="Documentary",Discovery Science
+https://mahaditv-secure.exaexamahadi.workers.dev/live/discovery_scie_abr/live/discovery_scie/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MZ9F9vqJ/image.png" group-title="Hindi",Sony Sab
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sub_hd_abr/live/sony_sub_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nLmSD9J7/fb0d71164127815-Y3Jvc-Cw4MDgs-Nj-My-LDAs-MA.png" group-title="Hindi",Sony Max 2
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sony_max_2_abr/live/sony_max_2_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/s2Wk8yKY/image.png" group-title="Hindi",Sony Max
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sony_max_sd_abr/live/sony_max_sd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xdjy0kdJ/088780e2037d8abf862871b20b6a037f.jpg" group-title="Hindi",Sony Max HD
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sony_max_hd_abr/live/sony_max_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vBfmkhd1/zee-tv-png.jpg" group-title="Hindi",Zee Tv
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zee_tv_hd_abr/live/zee_tv_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NjHZ1z8f/image.png" group-title="Hindi",Zee Bollywood
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zee_bollywood_abr/live/zee_bollywood_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vZF0dH97/image.png" group-title="Hindi",Zee Cinema HD
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zee_cinema_hd_abr/live/zee_cinema_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/V5yW1DJG/image.png" group-title="Hindi",Zee Action
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zee_action_abr/live/zee_action_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM3thWd/image.png" group-title="Hindi",Zee Anmol
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zee_anmol_abr/live/zee_anmol_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dDwn5wf/Hridoy-TV-new-channel-(20).webp" group-title="Hindi",Dangal
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/dangal.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RC3GQ8D1/image.png" group-title="Hindi",Sony Entertainmaint
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sony_ent_hd_abr/live/sony_ent_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifXTsYasj_oqC0aJUSJph1GFWh4Qdyj14DLnW_kzOrGGtVKeEC48yDQQZWJeA0TNVQ_bhFNoFwkL2kStUoXA6QiOvbPgCk2wXTDBV-ZUU3Cat7jgglb5t30l-z-GW9ZHsdhL14ekIcCtDJMZgC_xQQ3avDz1YLPPSdgc_dd8wquh2iSAwCo9e7hTvgNA/s1080/1000060552.png" group-title="Hindi",Zee Cafe
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zee_cafe_hd_abr/live/zee_cafe_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W358ystz/Colors-Hindi2025-IVP-LAND-917x516.jpg" group-title="Hindi",Colors
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/colors.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJlZ5eY8iUll1OFYBn_jUNjVBB5UMLHfLV-ZYfhSnOmrYWGHJHt9iwsgKI5lQ4aoXVj_2hIXCQnZClXBGZhgKvgXmrPykyFDdPP_J34bvZTXnyVZk-M1V1vPIo2E_RpgJXS_qJNeDufBLedvF4EZRXhXUqocmZTg-e7FGvSCarKQ9IK6ufwbedqSU88g/s600/Nur_20251219_134746_0000.png" group-title="Hindi",GoldMines
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/goldmites.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfLom3dWpBWUHUIZBQ9QMTZlmbIFDdFSskhC6DDu8wXzpSnESVyB0a0hl4kacJWragz25qJEhsGzOj52nmb9o9NP-vLodl9SNDUIT5eiUg3Yji5j0Xggif9pjNfQIDFI3up-W5RsmKSB7mIrxoHo0eODcY3QjShuIc1QZkWfiAD_rmOJnJq0_7eNXRw/s600/Nur_20251219_134816_0000.png" group-title="Hindi",Goldmines Movies
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/goldmites_movies.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/269vBkDd/image.png" group-title="Hindi",Sony Kal
+https://reseller-exatv.exaexamahadi.workers.dev/proxy/direct?url=https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTYxySnb/image.png" group-title="Kolkata",Sony Aath
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sony_aath_abr/live/sony_aath_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yv7mK1s/bfd6bce4165a.jpg" group-title="Kolkata",Enter10 Bangla
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/enter10_bangla.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/P5Ycx7xv/image.png" group-title="Kolkata",Khusboo Bangla
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/khusboo_bangla.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/13sV45VB/image.png" group-title="Kolkata",Zee Bangla
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/zee_bangla.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR9ViF2fhAJCjtYKxOw379wq6GWOBhsGllUGF5KX0d5CNXSXywf8UbvB2SzgSyE9Ktw36rWtCrqLrdeYmG2SF_lONpuCMNqh0QsxyFEyeEOvrYISSQHIF612yb00-7dcILywJwJP4h0jQvWMQvCbtRYIRrQFmDCEQ9Sr3A5z1z-tT4gc75mQ41H_-baA/s1080/1000063971.png" group-title="Kolkata",Zee Bangla Sonar
+https://mahaditv-secure.exaexamahadi.workers.dev/live/zeebangla_sonar_abr/live/zeebangla_sonar/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5y3fhpHN/hridoytvgate-(16).webp" group-title="Kolkata",Bangla+
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/bangla_plus.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50p7MZd4/images.jpg" group-title="Kolkata",Rupashi Bangla
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/rupsi_bangla.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fyJkPpbn/IMG-d6fd21a9-54c6-4bcd-af47-36defb758cd7.jpg" group-title="Kolkata",Rana Cable Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/rana_cable_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gk36P9DX/images.jpg" group-title="Kolkata",Rana Cable Movie
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/rana_cable_movie.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tRwJtz7L/image.png" group-title="Sports",Willow Sports
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/willow_sports.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgccM6ZGr3IWjVGn75GxLU04cwwWIzjmGVUhCR6ZVDrg5KtunAwdUynWXMkOv403KReDsJ46aSxr2dhoZv0apGjt5CmT-Rl4eMpOwPV7G1dgCzBPNcuNYGGJWEUQj_cFsY5umEMnntSScbYLTzPpQiMqhkjVoO3UTfDd3AfSSPiGljWYdq1ClTDgo5sUQ/s600/Nur_20251219_133601_0000.png" group-title="Sports",PTV Sports
+https://reseller-exatv.exaexamahadi.workers.dev/proxy/direct?url=https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PxGLgQfM/image.png" group-title="Sports",Sony Sports Ten 1
+https://mahaditv-secure.exaexamahadi.workers.dev/live/ten_1_hd_abr/live/ten_1_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vT2GsGLQ/image.png" group-title="Sports",Sony Sports Ten 2
+https://mahaditv-secure.exaexamahadi.workers.dev/live/ten_2_hd_abr/live/ten_2_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fbQDZ2XT/image.png" group-title="Sports",Sony Sports Ten 5
+https://mahaditv-secure.exaexamahadi.workers.dev/live/ten_5_hd_abr/live/ten_5_hd_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zGrqY2Tw/image.png" group-title="Sports",Ten Cricket
+https://mahaditv-secure.exaexamahadi.workers.dev/live/ten_cricket_abr/live/ten_cricket/index.m3u8
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvJ1HtheTbTZjOoXTO9KRK1fIhh1uXhyvSckbf05J7yIcdT4ZucX1fvfjnyiv9QK-m0pBK6MoY6KhcVPQpsRSXdgBFU612nmbKpY864gsoMvMaCyu_fOdNVbx6ADMbz2dftZ7-0Arzx81kC8nqbeduSEsquwrPpzNGm2wZw6rXHe79vlF7DokCavubWA/s600/Nur_20251107_160202_0000.png" group-title="Sports",DD Sports
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/dd_sports.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA8WcSdOODjCUK9dpcDupPCDhnBZ6Wv2AHl9gEpt3tgIRyjrS9vVjRy_2yZnnXMTGjpRBY7p5LU3ScCuhM73cOP6ccz691fgKTFInBTIzFincRZagu8qiE795zI4uO6wPx0a4TL0SAKK17gisOB5FV2vl4agfMx1-IccORSMutasTBelWU808iOHYLOg/s1080/1000063302.png" group-title="Sports",TyC Sports
+https://m.mxonlive.xyz/nexusstream/tycsport.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/90fJxjj8/image.png" group-title="Sports",Ge Fast
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/ge_fast.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4y7SYZR3/image.png" group-title="Sports",Euro Sport
+https://mahaditv-secure.exaexamahadi.workers.dev/live/euro_sports_hd_abr/live/euro_sports_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2SQ1XQD0/Ls0I7UY9ms-Y-B-Hqp-Mc3f-Knf-Dm-MDPz-M7J0dp-PCCPX680Em-Ovo-b-Sjq-Zyc08F4yk-NEs.png" group-title="bangla",Masranga TV
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/masranga_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NM9Y45b3/image.png" group-title="bangla",Deepto TV
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/deepto_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jdRmqDNF/image.png" group-title="bangla",Independent
+https://mahaditv-secure.exaexamahadi.workers.dev/live/independent_tv_abr/live/independent_tv_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KvFSKqXr/image.png" group-title="bangla",Jamuna tv
+https://mahaditv-secure.exaexamahadi.workers.dev/live/jamuna_tv_abr/live/jamuna_tv_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zGPh6VKY/Hridoy-TV-(3).webp" group-title="bangla",Madani Channel Bangla
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/madani_channel_bangla.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pL0jsKSG/image.png" group-title="bangla",Ananda tv
+https://mahaditv-secure.exaexamahadi.workers.dev/live/ananda_tv_abr/live/ananda_tv_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ydKs14Zk/image.pngkfq" group-title="bangla",Channel 24
+https://mahaditv-secure.exaexamahadi.workers.dev/live/channel_24_abr/live/channel_24_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DzyRBvLX/image.png" group-title="bangla",Asian tv
+https://mahaditv-secure.exaexamahadi.workers.dev/live/asian_tv_abr/live/asian_tv_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Dy5nKP5N/image.png" group-title="bangla",Gazi Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/gazi_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6qJCVGP7/image.png" group-title="bangla",Ekattor Tv
+https://mahaditv-secure.exaexamahadi.workers.dev/live/ekattor_tv_abr/live/ekattor_tv_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DwYGH8LV/Hridoy-TV-(2).webp" group-title="bangla",Peace Tv Bangla
+https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v4a1/mono.m3u8?sid=3oiT6yeWxkiobBdsmrZigw&bvr_flags=1&bvr_ch=PeaceTvBangla&bvr_bw=520000
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/90s50sQT/image.png" group-title="bangla",Rajdhani tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/rajdhani_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNPzHYtw/image.png" group-title="bangla",Channel 1
+https://mahaditv-secure.exaexamahadi.workers.dev/live/channel_1_abr/live/channel_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QjrPw1s1/7a733e74ad4c.jpg" group-title="bangla",SRK Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/srk_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEis7bNgGkPt4lYYUWyXxyhtyfksNKHjXmT2mQxdJv1T9IHWajVUc2mnZfpwZcW94LBXF_vPFsAut498y8EzmdkDyUpfHJ2OVNjbz_CbvMF0hEMcGlqvjKLjun6YaZSBDKiBBE9gY1dVq1LjxORP8rVeFT1IvBOkc-uximA02WW6TvkarM4IAE8oCPgPiA/s600/Nur_20251222_155730_0000.png" group-title="bangla",Channel 9
+https://mahaditv-secure.exaexamahadi.workers.dev/live/channel_9_abr/live/channel_9_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xjk6FwZQ/image.png" group-title="bangla",Star News
+https://mahaditv-secure.exaexamahadi.workers.dev/live/star_news_abr/live/star_news/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XYvfrf72/thumb-65a42be6a59b31705257958.jpg" group-title="bangla",Bangla tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/bangla_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjI6EgpZP4CbZzHpyPReyMxdJmXk8nhd1V1YKQLidx7qWowEomPZB1QHbUYaW2Oz_1ymH_4FHGvRw6V4V9syjpRj4BqaKnnEtGfePx0Zj87JMZmWctbEuRZh8TmXltisOUZpRxFjTge87f7TdzsLKDzyDNK53oxcnxHhmXId9lEG3OsypbMZT4nrn5eg/s600/1000059119.png" group-title="bangla",B Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/b_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gJKQ6R8K/IMG-20261202-115808.jpg" group-title="kids",Motu Patlu
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/motu_patlu.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/y6jPGjzG/images-q-tbn-ANd9Gc-TNsxd-B3k-EACzpx-EBLGHKRe1mms-Gaw-LLl-ZPew-s.jpg" group-title="kids",Oggy and Cockroaches
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/oggy_and_cockroaches.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vBq4rcpp/0d132d8c-b7e3-4c0e-b178-d574cd0d60a6-host-wbd-images-prod-vod-h264.jpg" group-title="kids",Doremon
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/doremon.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VN213f9T/quality-restoration-20261209152935918.jpg" group-title="kids",Kids Zone HD
+https://mahaditv-secure.exaexamahadi.workers.dev/kidzone/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPdBgWzc/edfaebe9084c7a7c494b0e61a48aad39.png" group-title="kids",ZB Cartoon
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/zb_cartoon.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7YFqzgHc/image.png" group-title="kids",Cartoon Network
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/cartoon_network.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vTMQ2CZg/hridoytvgate-(4).webp" group-title="kids",Mr. Bean
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/mr_bean.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KzWhg9TZ/Hridoy-TV-cartoon-(8).webp" group-title="kids",Sony Yay
+https://mahaditv-secure.exaexamahadi.workers.dev/live/sony_yay_abr/live/sony_yay_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jdJKNwCx/image.png" group-title="kids",Cartoon Network HD+
+https://mahaditv-secure.exaexamahadi.workers.dev/live/cn_hd_abr/live/cn_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJCHSN48/image.png" group-title="kids",Discovery Kids
+https://mahaditv-secure.exaexamahadi.workers.dev/live/discovery_kids_abr/live/discovery_kids/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pTPRpjCm/image.png" group-title="kids",Rongeen Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/rongeen_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fTyHZXLB/image.png" group-title="kids",Zoo Moo
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/zoo_moo.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ncW2DtqL/image.png" group-title="kids",Minimax
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/minimax.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBH6Va2WSKW2RV8Rn4mWb6Nc11g4k-0YiZQk4E-rdkJjr2odzGx17au8FEVJqBB4E9e3p3llmfmxAwkYNkts-ed9jW9-IosXV4L3OEfvIsXongKKMNLl9NFe8MFRcDSjgpZ2xPHcqhq3_QA8HwCNnljSW8JSK5my3uNvrqBil9w_WlssfIEsCh7ZBmPQ/s1080/1000098490.png" group-title="kids",Green Gold Tv
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/green_gold_tv.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1X6g3tVj/image.png" group-title="kids",Tom and Jerry
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/tom_and_jerry.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/28KHySbF/image.png" group-title="kids",Kiddo+
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/kiddo_plus.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9Fc8gvSr/image.png" group-title="kids",Tiny Pop
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/tiny_pop.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/V6RMJHFV/image.png" group-title="kids",Jungle Book
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dVvyxDry/image.png" group-title="kids",Pogo
+https://mahaditv-secure.exaexamahadi.workers.dev/live/pogo_sd_abr/live/pogo_sd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/c1MqFmcQ/image.png" group-title="kids",Bal Bharat
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/bal_bharat.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50dG3YYn/image.png" group-title="kids",Super Hungama
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/super_hungama.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/63M74wKX/In-Shot-20260722-230736763.jpg" group-title="kids",Hungama
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/hungama.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Rh3D2dMm/image.png" group-title="kids",Nick J.R
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/nick_jr.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FKNYvsKV/image.png" group-title="kids",Gopal Bhar
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/gopal_bhar.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MT220ZYm/Hridoy-TV-new-channels-(4).webp" group-title="kids",Batul the Great
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/batul_the_great.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7PQsGpKF/Hridoy-TV-pro-(17).webp" group-title="kids",Disney Junior
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/disney_junior.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0ZmMxziurWziD5EQjtlziQbbNNndvUFKXEutTb9LtCgQgjISobANhui_S8HvIjqJkWGKUXx5vcmBMaS2wcMqd2CGlz4boINVbgCpIojFHzTNd6bYQR8GV_mhlaL98XN355z-m5ZGJhsRJoy-UHJ4mrWchFD4BtFIcz-trnOqj739uGXWG3iPjKDvI/s1080/1000098459.png" group-title="kids",Epic Kids
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/epic-kids.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu_yHwHmpErn40B0lBW41JKAQNuWkNnNZzoJL5QBkU-9_QPVT5jQhL4yMzM2XBPBX3CorKWC0c8gbR-swf_VwYELCjTYKgZSxahvm1CTDjRUCxZXqET4QiYVZ3Ht8Uwaf69Xf7zBQrCWdeaSaEDZhyphenhyphenF1F83RSIqUxtXhbcbP2eyQUD-muEcp5Prq1R/s600/Nur_20251103_234937_0000.png" group-title="kids",AMC Anime
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/amc_anime.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/y6g7zK9r/Enhancer-Ultra-HD-download.png" group-title="kids",Pop
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/pop.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wTZ7jPFz/IMG-7ba40c33-30b4-4a3e-babd-9e5ca89e0ceb.jpg" group-title="kids",Takumar Julie
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/takumar_julie.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/t4m3N29B/images.jpg" group-title="kids",Ninja Hattori
+https://kera-mc-free-mona-kora-use-kor.exaexamahadi.workers.dev/ninja_hattori.m3u8?link-chur-sabdhan-ho=3772829292
+#EXTINF:-1 tvg-id="SomoyTV.bd" tvg-name="SOMOY TV" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/somoy_tv.png" group-title="News",SOMOY TV
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/SOMOY_TV/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ChannelI.bd" tvg-name="Channel I" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/channel_i.png" group-title="News",Channel I
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Channel_I/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="EkattorTV.bd" tvg-name="Ekattor TV" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/ekattor_tv.png" group-title="News",Ekattor TV
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Ekattor_TV/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="IndependentTV.bd" tvg-name="Independent TV" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/independent_tv.png" group-title="News",Independent TV
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Independent_TV/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="NTV.bd" tvg-name="NTV" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/ntv.png" group-title="News",NTV
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/NTV/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="MAASRANGA HD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/maasranga_hd.png" group-title="Bangla Entertainment",MAASRANGA HD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/MAASRANGA_HD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ColorsBanglaHD.in" tvg-name="COLORS BANGLA HD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/colors_bangla_hd.png" group-title="Bangla Entertainment",COLORS BANGLA HD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/COLORS_BANGLA_HD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ZeeBanglaHD.in" tvg-name="ZEE BANGLA HD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/zee_bangla_hd.png" group-title="Bangla Entertainment",ZEE BANGLA HD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/ZEE_BANGLA_HD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ZeeBanglaCinema.in" tvg-name="Zee Bangla Cinema" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/zee_bangla_cinema.png" group-title="Bangla Movies",Zee Bangla Cinema
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Zee_Bangla_Cinema/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="JalshaMovies.in" tvg-name="Jalsha Movies" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/jalsha_movies.png" group-title="Bangla Movies",Jalsha Movies
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Jalsha_Movies/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="SonyAath.in" tvg-name="SONY AAT" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/sony_aat.png" group-title="Bangla Entertainment",SONY AAT
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/SONY_AAT/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in" tvg-name="SET" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/set.png" group-title="Hindi Entertainment",SET
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/SET/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ColorsHD.in" tvg-name="Colors HD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/colors_hd.png" group-title="Hindi Entertainment",Colors HD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Colors_HD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="Enter10.in" tvg-name="ENTER10" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/enter10.png" group-title="Hindi Entertainment",ENTER10
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/ENTER10/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="GSeries.in" tvg-name="G series" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/g_series.png" group-title="Entertainment",G series
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/G_series/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="SonyMAXHD.in" tvg-name="sonymaxhd" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/sonymaxhd.png" group-title="Movies",sonymaxhd
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/sonymaxhd/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="StarGold.in" tvg-name="STAR Gold" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/star_gold.png" group-title="Movies",STAR Gold
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/STAR_Gold/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ZeeCinemaHD.in" tvg-name="Z Cinema HD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/z_cinema_hd.png" group-title="Movies",Z Cinema HD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Z_Cinema_HD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="AndPicturesHD.in" tvg-name="AndPictureHD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/andpicturehd.png" group-title="Movies",AndPictureHD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/AndPictureHD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="Bein Sports 1" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/bein_sports_1.png" group-title="Sports",Bein Sports 1
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Bein_Sports_1/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="ASportsHD.pk" tvg-name="ASportsHD" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/asportshd.png" group-title="Sports",ASportsHD
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/ASportsHD/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="CartoonNetwork.in" tvg-name="cartoon Network" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/cartoon_network.png" group-title="Kids",cartoon Network
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/cartoon_Network/index.m3u8?token=exatvdigital
+#EXTINF:-1 tvg-id="NickJr.in" tvg-name="Nick JR" tvg-logo="https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/logos/nick_jr.png" group-title="Kids",Nick JR
+https://8080-agriy3q7i4twke55dve5ixpzli.instabox.tech/Nick_JR/index.m3u8?token=exatvdigital
