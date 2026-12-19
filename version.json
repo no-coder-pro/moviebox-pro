@@ -1,7 +1,7 @@
 {
   "version": "3.0.1",
   "title": "MovieBox Pro v3.0.1 🚀",
-  "changelog": "• New MovieBox Browser APK (Fastest): Launches directly in Chrome / External Browser with Glass UI & background server\n• NetGuard Anti-MITM Security: Blocks proxy/capture tools & protects API keys on Android\n• Hardened Windows EXE, BAT & Linux SH Builds: Fixed PyCryptodome bundling, optimize=2 bytecode vault & stripped assets\n• Liquid Glass UI, 16x Parallel Downloads, Multi-Engine Streaming & Live TV / Sports Hub",
+  "changelog": "• Liquid Glass UI Redesign: Frosted glass navbar, cards, modals, search dropdown & Liquid Glass toasts\n• 16x Parallel Downloads (PC & Android): Reload-proof background HLS/DASH/MP4 downloads with native MP4 muxing & live progress\n• Multi-Engine Streaming: MovieBox + MovieLinkBD (MLBD) + ChobiPlay + Anikoto Anime fallback with Skip Intro/Outro & 3s MLBD auto-mute\n• Live TV & Sports Hub: 50+ providers, Favorites pinning, Auto-Reconnect & 3-source sports fallback\n• Cast Profiles & More Like This: Actor filmography pages, exact-title/year TMDB matching & infinite-scroll recommendations\n• Shake-to-Report Bug (APK): Shake phone to attach Logcat logs & send bug reports\n• AI Picks, What's New Drawer & Dynamic TMDB Hero Backdrops",
   "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk",
   "browser_apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Browser.apk",
   "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe",
