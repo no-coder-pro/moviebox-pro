@@ -13,6 +13,7 @@ All-in-one **Liquid Glass** streaming hub for **Android**, **Windows**, and **Li
 
 ## 📥 Downloads
 - **Android APK:** [MovieBox.apk](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk)
+- **Android APK Fastest:** [MovieBox.apk](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Browser.apk)
 - **Windows Desktop:** [MovieBox.exe](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe)
 - **Windows Launcher (.BAT):** [MovieBox_Windows.bat](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Windows.bat)
 - **Linux / Termux (.SH):** [MovieBox_Linux.sh](https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Linux.sh)
