@@ -433,6 +433,11 @@
                 <div class="stat-chip">4K / 1080p Ready</div>
             </div>
 
+            <div style="margin: 22px auto 8px; max-width: 980px;">
+                <img src="screenshots/banner.png" alt="BBINL Movies Banner"
+                    style="width:100%;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,0.14);box-shadow:0 20px 50px rgba(0,0,0,0.55);display:block;">
+            </div>
+
             <div class="dl-grid">
                 <a class="dl-card" id="dlBrowserApk"
                     href="https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Browser.apk"
@@ -525,7 +530,7 @@
         <div class="feat-grid">
             <div class="feat-card">
                 <h4>Multi-Engine Streaming</h4>
-                <p>MovieBox + MovieLinkBD (MLBD) + ChobiPlay + Anikoto Anime fallback with Sub/Dub, multi-server
+                <p>MovieBox + MLBD + ChobiPlay + Anikoto Anime fallback with Sub/Dub, multi-server
                     switching, and 1080p/4K playback.</p>
             </div>
             <div class="feat-card">
@@ -559,33 +564,69 @@
         <div class="shot-grid">
             <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/home.png" alt="Glass UI Home & Dynamic Backdrops">
+                    <img src="screenshots/home.png" alt="Liquid Glass Home & Dynamic Backdrops">
                 </div>
-                <div class="shot-cap">Glass UI Home &amp; Dynamic Backdrops</div>
+                <div class="shot-cap">Liquid Glass Home &amp; Dynamic Backdrops</div>
             </div>
             <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/player.png" alt="Player, Cast & More Like This">
+                    <img src="screenshots/search.png" alt="Multi-Provider Search & Filter">
                 </div>
-                <div class="shot-cap">Player, Cast &amp; More Like This</div>
+                <div class="shot-cap">Multi-Provider Search &amp; Filter</div>
             </div>
             <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/tvplayerpage.png" alt="Live TV Player & Controls">
+                    <img src="screenshots/tv%20show.png" alt="TV Shows Catalog">
                 </div>
-                <div class="shot-cap">Live TV Player &amp; Quality/Subtitle Controls</div>
+                <div class="shot-cap">TV Shows &amp; Series Catalog</div>
             </div>
             <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/tvprovider.png" alt="Live TV Multi-Provider Hub">
+                    <img src="screenshots/animations.png" alt="Anime & Animation Hub">
+                </div>
+                <div class="shot-cap">Anime &amp; Animation Hub</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/player.png" alt="Player & Controls">
+                </div>
+                <div class="shot-cap">Player, Subtitles &amp; Controls</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/cast%20page.png" alt="Cast Filmography">
+                </div>
+                <div class="shot-cap">Cast &amp; Filmography Explorer</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/similer%20movies.png" alt="More Like This Recommendations">
+                </div>
+                <div class="shot-cap">Similar Movies &amp; Recommendations</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/tv.png" alt="Live TV 50+ Providers Hub">
                 </div>
                 <div class="shot-cap">Live TV 50+ Providers Hub</div>
             </div>
             <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
-                    <img src="screenshots/tvsportslive.png" alt="Live Sports Streaming">
+                    <img src="screenshots/tv%20play.png" alt="Live TV Player & Controls">
                 </div>
-                <div class="shot-cap">Live Sports &amp; Match Streams</div>
+                <div class="shot-cap">Live TV Player &amp; Quality Controls</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/sports.png" alt="Sports Hub & Matches">
+                </div>
+                <div class="shot-cap">Live Sports Hub &amp; Match Channels</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/sports%20play.png" alt="Live Sports ClearKey DASH Player">
+                </div>
+                <div class="shot-cap">Live Sports ClearKey DASH Player</div>
             </div>
             <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
                 <div class="shot-img-wrap">
@@ -599,6 +640,12 @@
                         alt="What's New & Watch History">
                 </div>
                 <div class="shot-cap">What's New Drawer &amp; Watch History</div>
+            </div>
+            <div class="shot-card" onclick="openShotModal(this)" style="cursor:pointer;">
+                <div class="shot-img-wrap">
+                    <img src="screenshots/lan%20share.png" alt="LAN Multi-Device Sharing">
+                </div>
+                <div class="shot-cap">LAN Multi-Device Sharing</div>
             </div>
         </div>
     </main>
@@ -640,7 +687,7 @@
             document.getElementById('shotLightbox').style.display = 'flex';
         }
         const APP_LINKS = {
-            version: 'v3.0.1',
+            version: 'v3.0.2',
             browserApk: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox_Browser.apk',
             apk: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.apk',
             exe: 'https://github.com/no-coder-pro/moviebox-pro/releases/latest/download/MovieBox.exe',
