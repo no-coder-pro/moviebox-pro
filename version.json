@@ -1,10 +1,10 @@
 {
-  "version": "3.0.2",
-  "title": "BBINL Movies v3.0.2",
-  "changelog": "• Liquid Glass UI Redesign\n• Fast Load Every Page and Fixed Hang Issue\n• 16x Parallel Downloads\n• Improved mobile category & search provider\n• Live TV & Sports Hub: 50+ providers, Favorites pinning, Auto-Reconnect\n• Shake the Phone to Report Bug\n• AI Picks, What's New Drawer Get All New Updates",
-  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox.apk",
-  "browser_apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox_Browser.apk",
-  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox.exe",
-  "bat_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox_Windows.bat",
-  "sh_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox_Linux.sh"
+  "version": "3.0.3",
+  "title": "BBINL Movies v3.0.3 - MovieBox Pro",
+  "changelog": "• Dedicated Downloads Manager\n• Poster Thumbnails & Full Player for Offline Playback\n• Multi-Provider Bulk Episode Downloader\n• Swipeable Spotlight Hero on Movies, TV Shows & Animation\n• Search Popup: Hot Movies/Series & Fixed Provider Filter\n• Fixed Missing Seasons & Watch History Playback on Android",
+  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox.apk",
+  "browser_apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox_Browser.apk",
+  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox.exe",
+  "bat_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox_Windows.bat",
+  "sh_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox_Linux.sh"
 }
