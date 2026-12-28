@@ -1,10 +1,11 @@
 {
-  "version": "3.0.3",
-  "title": "BBINL Movies v3.0.3 - MovieBox Pro",
-  "changelog": "• Dedicated Downloads Manager\n• Poster Thumbnails & Full Player for Offline Playback\n• Properly Watch History Save and Marked The Watched cintent\n• Multi-Provider Bulk Episode Downloader\n• Swipeable Spotlight Hero on Movies, TV Shows & Animation\n• Search Popup: Hot Movies/Series & Fixed Provider Filter\n• Fixed Missing Seasons & Watch History Playback on Android",
-  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox.apk",
-  "browser_apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox_Browser.apk",
-  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox.exe",
-  "bat_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox_Windows.bat",
-  "sh_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.3/MovieBox_Linux.sh"
+  "version": "3.0.4",
+  "title": "BBINL Movies v3.0.4 - MovieBox Pro",
+  "changelog": "• Download Size Display for Movies, Episodes & Bulk Downloads\n• Bug Report & Feature Request Modal (with Shake to Report)\n• Faster Tab Page & Image Loading with Smooth Scroll Fix\n• Fixed Mobile Video Stuttering & Buffering for Stable Frame Rate\n• EXE Uninstall Support (PC)\n• Single-Instance Guard, Synced Multi-Tab Shutdown (PC)\n• Fully Responsive Player & Navbar (PC)\n• Stronger Adult/Softcore Filter in 18+ Allowed Mode",
+  "apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox.apk",
+  "browser_apk_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Browser.apk",
+  "exe_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox.exe",
+  "portable_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Portable.zip",
+  "bat_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Windows.bat",
+  "sh_url": "https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Linux.sh"
 }
