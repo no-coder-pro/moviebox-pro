@@ -2,9 +2,9 @@
   <img src="screenshots/banner.png" alt="BBINL Movies Banner" width="100%">
 </p>
 
-# BBINL Movies (v3.0.2)
+# BBINL Movies (v3.0.4)
 
-[![Version](https://img.shields.io/badge/version-3.0.2-brightgreen.svg)](https://github.com/no-coder-pro/moviebox-pro/releases/tag/v3.0.2)
+[![Version](https://img.shields.io/badge/version-3.0.2-brightgreen.svg)](https://github.com/no-coder-pro/moviebox-pro/releases/tag/v3.0.4)
 [![Platform](https://img.shields.io/badge/platform-Android%20|%20Windows%20|%20Linux-red.svg)](#downloads)
 [![Release](https://img.shields.io/github/v/release/no-coder-pro/moviebox-pro?color=e50914)](https://github.com/no-coder-pro/moviebox-pro/releases/latest)
 
@@ -12,15 +12,15 @@
 
 ---
 
-## Downloads (v3.0.2)
+## Downloads (v3.0.4)
 
 | Platform | Edition | Download |
 | :--- | :--- | :--- |
-| **Android (Recommended)** | Browser Edition (`MovieBox_Browser.apk`) | [Download Browser .APK](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox_Browser.apk) |
-| **Android (Standalone)** | WebView Edition (`MovieBox.apk`) | [Download .APK](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox.apk) |
-| **Windows** | Portable Desktop App (`MovieBox.exe`) | [Download .EXE](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox.exe) |
-| **Windows Launcher** | One-Click Batch (`MovieBox_Windows.bat`) | [Download .BAT](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox_Windows.bat) |
-| **Linux / Termux** | Shell Launcher (`MovieBox_Linux.sh`) | [Download .SH](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.2/MovieBox_Linux.sh) |
+| **Android (Recommended)** | Browser Edition (`MovieBox_Browser.apk`) | [Download Browser .APK](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Browser.apk) |
+| **Android (Standalone)** | WebView Edition (`MovieBox.apk`) | [Download .APK](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox.apk) |
+| **Windows** | Portable Desktop App (`MovieBox.exe`) | [Download .EXE](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox.exe) |
+| **Windows Launcher** | One-Click Batch (`MovieBox_Windows.bat`) | [Download .BAT](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Windows.bat) |
+| **Linux / Termux** | Shell Launcher (`MovieBox_Linux.sh`) | [Download .SH](https://github.com/no-coder-pro/moviebox-pro/releases/download/v3.0.4/MovieBox_Linux.sh) |
 
 ---
 
