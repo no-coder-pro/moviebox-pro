@@ -4,7 +4,7 @@
 
 # BBINL Movies (v3.0.4)
 
-[![Version](https://img.shields.io/badge/version-3.0.2-brightgreen.svg)](https://github.com/no-coder-pro/moviebox-pro/releases/tag/v3.0.4)
+[![Version](https://img.shields.io/badge/version-3.0.4-brightgreen.svg)](https://github.com/no-coder-pro/moviebox-pro/releases/tag/v3.0.4)
 [![Platform](https://img.shields.io/badge/platform-Android%20|%20Windows%20|%20Linux-red.svg)](#downloads)
 [![Release](https://img.shields.io/github/v/release/no-coder-pro/moviebox-pro?color=e50914)](https://github.com/no-coder-pro/moviebox-pro/releases/latest)
 
